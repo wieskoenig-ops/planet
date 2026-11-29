@@ -25,8 +25,32 @@ RUBRIKEN = {
 # Neueste zuerst nicht nötig – wird nach Datum sortiert.
 ESSAYS = [
     {
+        'id': 'cop31', 'rubrik': 'klima', 'datum': '2026-11-29', 'motiv': 'cop31',
+        'related': ['scheitern', 'finanzierung', 'overshoot'],
+        'de': {'slug': 'cop31', 'titel': 'Der Text, den es nicht gibt',
+               'dek': 'Die COP31 hatte sich viel vorgenommen und nichts beschlossen. Was die Lücke zwischen Erwartung und Ergebnis über Systeme sagt.',
+               'desc': 'Die COP31 in Antalya endete ohne Abschlusstext. Ein Essay über schrumpfende Entwürfe, die Konsensregel und das, was unabhängig vom Text weiterläuft.',
+               'teaser': 'Wie ein Entwurf bei jeder Runde seine schärfsten Kanten verliert, warum er trotzdem scheiterte und was unabhängig vom Text weiterläuft.'},
+        'en': {'slug': 'cop31', 'titel': 'The text that does not exist',
+               'dek': 'COP31 set out to do a great deal and adopted nothing. What the gap between expectation and outcome says about systems.',
+               'desc': 'COP31 in Antalya ended without a closing text. An essay on shrinking drafts, the consensus rule and what carries on regardless of the text.',
+               'teaser': 'How a draft loses its sharpest edges with every round, why it failed anyway, and what carries on regardless of the text.'},
+    },
+    {
+        'id': 'finanzierung', 'rubrik': 'klima', 'datum': '2026-11-29', 'motiv': 'finanzierung',
+        'related': ['cop31', 'elektrifizierung', 'wasser'],
+        'de': {'slug': 'finanzierung', 'titel': 'Überspringen statt Nachholen',
+               'dek': 'Afrika könnte die Verbrenner-Phase auslassen. Die Panels sind billig, das Kapital ist es nicht. Und die Zusagen schrumpfen.',
+               'desc': 'Solar ist billig, Kapital nicht. Ein Essay über Klimafinanzierung nach dem Scheitern der COP31, Kapitalkosten und die Frage, was Vertrauen kostet.',
+               'teaser': 'Solar ist billig, Kapital nicht. Über Kapitalkosten, drei Zahlen, die nicht zusammenpassen, und warum Vertrauen eine Hysterese hat.'},
+        'en': {'slug': 'finance', 'titel': 'Leapfrogging, not catching up',
+               'dek': 'Africa could skip the combustion phase. The panels are cheap, the capital is not. And the pledges are shrinking.',
+               'desc': 'Solar is cheap, capital is not. An essay on climate finance after the failure of COP31, the cost of capital and the question of what trust costs.',
+               'teaser': 'Solar is cheap, capital is not. On the cost of capital, three figures that do not add up, and why trust has hysteresis.'},
+    },
+    {
         'id': 'scheitern', 'rubrik': 'politik', 'datum': '2026-11-27', 'motiv': 'scheitern',
-        'related': ['politik', 'overshoot', 'hysterese'],
+        'related': ['cop31', 'politik', 'overshoot'],
         'de': {'slug': 'scheitern', 'titel': 'Die offene Stelle',
                'dek': 'Ist das Scheitern von Antalya eine Chance? Was Kopenhagen lehrt, was Koalitionen können und warum sich der Konsens nur im Konsens abschaffen lässt.',
                'teaser': 'Ein Scheitern hat keine Richtung. Über Kopenhagen und Paris, die Konsensregel, die Koalition von Santa Marta und die Frage, wer die offene Stelle füllt.'},
@@ -60,7 +84,7 @@ ESSAYS = [
     },
     {
         'id': 'wasser', 'rubrik': 'klima', 'datum': '2026-11-22', 'motiv': 'wasser',
-        'related': ['overshoot', 'hysterese', 'amoc'],
+        'related': ['overshoot', 'elektrifizierung', 'amoc'],
         'de': {'slug': 'wasser', 'titel': 'Das Sparkonto',
                'dek': 'Gletscher, Grundwasser und das Wort, das gerade seine Bedeutung wechselt.',
                'desc': 'Von der Wasserkrise zum Wasserbankrott: Was Gletscher und Grundwasserleiter über Kipppunkte und Hysterese erzählen.',

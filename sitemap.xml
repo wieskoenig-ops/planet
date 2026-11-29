@@ -31,6 +31,26 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://planet.emergenz.art/en/about/"/>
   </url>
   <url>
+    <loc>https://planet.emergenz.art/cop31/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://planet.emergenz.art/cop31/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://planet.emergenz.art/en/cop31/"/>
+  </url>
+  <url>
+    <loc>https://planet.emergenz.art/en/cop31/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://planet.emergenz.art/cop31/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://planet.emergenz.art/en/cop31/"/>
+  </url>
+  <url>
+    <loc>https://planet.emergenz.art/finanzierung/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://planet.emergenz.art/finanzierung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://planet.emergenz.art/en/finance/"/>
+  </url>
+  <url>
+    <loc>https://planet.emergenz.art/en/finance/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://planet.emergenz.art/finanzierung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://planet.emergenz.art/en/finance/"/>
+  </url>
+  <url>
     <loc>https://planet.emergenz.art/scheitern/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://planet.emergenz.art/scheitern/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://planet.emergenz.art/en/failure/"/>
