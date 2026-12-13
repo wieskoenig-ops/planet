@@ -163,10 +163,10 @@ ESSAYS = [
         'related': ['hysterese', 'politik', 'ki'],
         'de': {'slug': 'amoc', 'titel': 'Das Förderband stirbt leise',
                'dek': 'Ein Essay über die AMOC, die Physik der Unumkehrbarkeit und das Versagen des linearen Denkens.',
-               'teaser': 'Die Atlantische Umwälzzirkulation schwächelt. Frühwarnzeichen, Hysterese und eine Politik, die ihre Messinstrumente abbaut.'},
+               'teaser': 'Die Atlantische Umwälzzirkulation schwächelt. Frühwarnzeichen, Hysterese und Messinstrumente, die jedes Jahr neu verteidigt werden müssen.'},
         'en': {'slug': 'amoc', 'titel': 'The conveyor belt dies quietly',
                'dek': 'An essay on the AMOC, the physics of irreversibility and the failure of linear thinking.',
-               'teaser': 'The Atlantic overturning circulation is weakening. Early warning signs, hysteresis, and a policy that dismantles its own instruments.'},
+               'teaser': 'The Atlantic overturning circulation is weakening. Early warning signs, hysteresis, and instruments that have to be defended every year.'},
     },
 ]
 BY_ID = {e['id']: e for e in ESSAYS}
